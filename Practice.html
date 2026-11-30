@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors Practice</title>
+
+    <style>
+        .boxes {
+            padding: 15px;
+            border: 2px solid black;
+        }
+
+        .box {
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid gray;
+        }
+
+        .box:first-child {
+            background-color: lightcoral;
+        }
+
+        .box:nth-child(even) {
+            background-color: lightblue;
+        }
+
+        [data-color="primary"] {
+            margin-top: 20px;
+        }
+
+        .box::first-letter {
+            color: purple;
+            font-size: 28px;
+        }
+
+        .boxes::before {
+            content: "Before content";
+            display: block;
+            color: blue;
+        }
+
+        .boxes::after {
+            content: "After content";
+            display: block;
+            color: red;
+        }
+
+        ::selection {
+            color: white;
+            background-color: black;
+        }
+
+        input::placeholder {
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <div class="boxes">
+        <div class="box" data-color="primary">First box</div>
+        <div class="box">Second box</div>
+        <div class="box">Third box</div>
+        <div class="box">Fourth box</div>
+    </div>
+
+    <p>Select some text to test the selection style.</p>
+
+    <input type="text" placeholder="Type your name here">
+</body>
+</html>

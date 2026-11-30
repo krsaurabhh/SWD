@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box model</title>
+    <style>
+        * {
+            margin: 10px;
+            padding: 10px;
+        }
+
+        .box {
+            background-color: lightblue;
+        }
+
+        .box1 {
+            color: red;
+            padding: 10px;
+            margin: 05px;
+            border: 01px solid black;
+            height: 50px;
+            box-sizing: border-box;
+        }
+
+        .box2 {
+            color: green;
+            padding: 10px;
+            margin: 05px;
+            border: 01px solid black;
+            height: 50px;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box box1">I am a box</div>
+    <div class="box box2">I am other box</div>
+</body>
+
+</html>

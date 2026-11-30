@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Multicolor Website</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap");
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+
+        .poppins-light {
+          font-family: "Poppins", sans-serif;
+          font-weight: 300;
+          font-style: normal;
+        }
+
+        .poppins-regular {
+          font-family: "Poppins", sans-serif;
+          font-weight: 400;
+          font-style: normal;
+        }
+      }
+
+      :root {
+        --primary-color: #242424;
+        --secondary-color: #ff0000;
+        --text-color: #faf8f8;
+      }
+
+      body {
+        background-color: var(--secondary-color);
+      }
+
+      nav {
+        /* background-color: #333; */
+        background-color: var(--primary-color);
+        color: var(--text-color);
+        /* text-align: center; */
+        padding: 12px 0;
+      }
+
+      ul li {
+        list-style: none;
+        display: inline-block;
+        padding: 23px;
+        font-weight: bolder;
+        color: var(--text-color);
+        font-size: 20px;
+        transition: 0.5s;
+      }
+
+      ul li a {
+        text-decoration: none;
+        color: var(--text-color);
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/">About</a></li>
+          <li><a href="/">Services</a></li>
+          <li><a href="/">Contact Us</a></li>
+        </ul>
+      </nav>
+    </header>
+  </body>
+</html>

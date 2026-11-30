@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <style>
+        /* Element Selector */
+        div {
+            color: white;
+            background-color: red;
+        }
+
+        /* Class Selector */
+        .red {
+            color: white;
+            background-color: blue;
+        }
+
+        /* ID Selector */
+        #green {
+            color: white;
+            background-color: green;
+        }
+
+        /* Child Selector */
+        div>p {
+            color: white;
+            background-color: brown;
+        }
+
+        /* Descendant Selector */
+        div p {
+            color: white;
+            background-color: purple;
+        }
+
+        /* Universal Selector */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Pseudo-class Selector */
+        a:visited {
+            color: blue;
+        }
+
+        a:link {
+            color: red;
+        }
+
+        a:hover {
+            color: green;
+        }
+
+        a:active {
+            color: yellow;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 style="text-align: center;">CSS Selectors</h1>
+    <p style="text-align: justify;">CSS selectors are used to select (or find) and style HTML elements. There are
+        several types of selectors,
+        including element
+        selectors, class selectors, and ID selectors.
+    </p>
+    <h4><a href="https://www.w3schools.com/cssref/css_selectors.asp" target="_blank">Learn more about CSS Selectors</a>
+    </h4>
+    <div>Element Selector (Selects all elements of a specific type.)
+        For example, the following CSS rule will select all "<div>" elements and apply the specified styles to them.
+
+            <pre>
+                div {
+                    color: white;
+                    background-color: red;
+                }
+            </pre>
+        </div>
+        <div class="red">Class Selector (Selects elements based on their class attribute.)
+            For example, the following CSS rule will select all elements with the "class red" and apply the specified
+            styles to them.
+
+            <pre>
+                .red {
+                    color: white;
+                    background-color: blue;
+                }
+            </pre>
+        </div>
+        <div id="green">ID Selector (Selects a single element based on its unique ID attribute.)
+            For example, the following CSS rule will select the element with the "id green" and apply the specified
+            styles to it.
+
+            <pre>
+                #green {
+                    color: white;
+                    background-color: green;
+                }
+            </pre>
+        </div>
+        <div style="color:white; background-color: brown;">Child Selector (Select and style every element that are
+            direct children of a "&lt;div&gt;" element.
+            <p style="color:white; background-color: brown;">For example,
+                the following CSS rule will select all "&ltp&gt;" elements that are direct children of a"&lt;div&gt;"
+                element and apply the specified styles to them.</p>
+
+            <pre style="color:white; background-color: brown;">
+                    div>p {
+                        color: white;
+                        background-color: brown;
+                    }
+                </pre>
+            </p>
+        </div>
+        <div style="color:white; background-color: purple;">Descendant Selector (Select and style every element that are
+            descendants of a "&lt;div&gt;" element.)
+            <article>
+                <p>For example,
+                    the following CSS rule will select all "&ltp&gt;" elements that are descendants of a"&lt;div&gt;"
+                    element and apply the specified styles to them.</p>
+                <pre>
+                div p {
+                    color: white;
+                    background-color: purple;
+                }
+            </pre>
+        </div>
+
+</body>
+
+</html>

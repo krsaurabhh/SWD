@@ -1,0 +1,44 @@
+<!-- Write html and css code to style a paragraph inside a div
+which contains 5 other paragraphs. The first paragraph must have
+background color yellow and text color red. The other paragraphs
+must have background color blue and text color white. The HMTL
+is written below for your reference. Do not change this html code. -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paragraph Styling</title>
+    <style>
+        /* All paragraphs inside the div should have blue background and white text color, except the first paragraph which should have yellow background and red text color. */
+        p {
+            background-color: blue;
+            color: white;
+        }
+
+        /* All the first paragraphs inside the div should have yellow background and red text color. */
+        div p:first-child {
+            background-color: yellow;
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <!-- This is the first paragraph of the first div, so it will have yellow background and red text color. -->
+        <p>This is first Paragraph.</p>
+        <p>This is second Paragraph</p>
+        <p>This is third Paragraph</p>
+    </div>
+    <div>
+        <!-- This is the first paragraph of the second div, so it will have yellow background and red text color. -->
+        <p>This is fourth Paragraph</p>
+        <p>This is fifth Paragraph</p>
+        <p>This is sixth Paragraph</p>
+    </div>
+</body>
+
+</html>

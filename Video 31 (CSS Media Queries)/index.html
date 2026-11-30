@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Media Queries</title>
+    <style>
+        body {
+            background-color: lightblue;
+        }
+
+        @media only screen and (orientation: landscape) {
+            body {
+                background-color: lightyellow;
+            }
+        }
+
+        @media only screen and (max-width: 445px) {
+            body {
+                background-color: lightgreen;
+            }
+        }
+
+        .boxex {
+            display: flex;
+            /* flex-direction: row; */
+        }
+
+        .boxes {
+            flex-direction: column;
+        }
+
+        .box {
+            width: 344px;
+            height: 344px;
+            background-color: red;
+            margin: 3px;
+            padding: 3px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>I am light blue</div>
+    <div class="box">Box1</div>
+    <div class="box">Box2</div>
+    <div class="box">Box3</div>
+</body>
+
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Float & Clear</title>
+    <style>
+      .cards {
+        border: 2px solid black;
+        display: flow-root;
+      }
+
+      .card {
+        border: 2px solid red;
+      }
+
+      img {
+        float: right;
+      }
+
+      .card:nth-child(2) {
+        background-color: yellow;
+        clear: right;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="cards">
+      <img
+        src="https://images.pexels.com/photos/12421204/pexels-photo-12421204.jpeg"
+        alt=""
+        width="300"
+        height="200"
+      />
+      <div class="card">
+        <p>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Iusto quidem
+          libero, voluptates doloribus facilis labore, sequi quis, voluptate
+          porro placeat saepe harum dolor veniam quibusdam suscipit quaerat
+          neque sed recusandae nemo! Odit corporis modi et.
+        </p>
+      </div>
+      <div class="card">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem
+        aut quidem molestias temporibus, asperiores possimus suscipit impedit
+        dignissimos adipisci officia aperiam nostrum! Ea mollitia excepturi
+        tempore suscipit assumenda quo soluta quia exercitationem cumque ipsam,
+        recusandae ullam laborum incidunt distinctio natus laboriosam cum nobis
+        quas amet eaque provident molestiae. Illo, rerum.
+      </div>
+      <div class="card">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Incidunt,
+        maxime provident. Nesciunt velit provident dolorum vitae assumenda
+        necessitatibus nulla consequuntur iure quaerat est reprehenderit numquam
+        sint, optio ipsam temporibus sed suscipit fuga tempora nihil corporis
+        unde. Sunt possimus, minima sapiente voluptatibus dolore repellat
+        quaerat officia ex assumenda eaque, impedit dignissimos?
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+:root {
+            --color: red;
+            --seccolor: lightblue;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .nav {
+            background-color: red;
+        }
+
+        ul {
+            display: flex;
+            justify-content: space-around;
+        }
+
+        ul li {
+            list-style: none;
+            padding: 20px;
+            border: 12px solid var(--seccolor);
+        }
+
+        ul li:first-child {
+            --color: orange;
+            background-color: var(--color);
+        }
+
+        .container {
+            background-color: lightblue;
+
+        }
